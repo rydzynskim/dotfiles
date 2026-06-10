@@ -1,6 +1,7 @@
 [user]
         name = Mitch Rydzynski
         email = mitch.rydzynski@gmail.com
+        signingkey = /Users/mitchrydzynski/.ssh/id_ed25519.pub
 [init]
         defaultbranch = main
 [branch]
@@ -22,3 +23,7 @@
         ca = commit --amend
         sl = rebase -i HEAD~5
         co = checkout
+[commit]
+        gpgsign = true
+[gpg]
+        format = ssh
